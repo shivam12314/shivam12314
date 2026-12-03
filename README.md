@@ -1,37 +1,28 @@
-# Hi, I am shivam!
+# Hi, I'm Shivam 👋
+
+B.Tech CSE (AI & ML) Student at K.R. Mangalam University.
 
 ## About Me
-
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2026–30)
-
-- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
-
-- Interested in: [Cybersecurity / AI-ML / Full-Stack Development / Data Science]
+- 🌱 Currently learning Python, Linux and Web Development.
+- 💻 Interested in Artificial Intelligence and Machine Learning.
+- 🚀 Building beginner-friendly development projects.
 
 ## Technical Skills
 
-| Category | Technologies |
+| Skill | Area |
+|---|---|
+| Python | Programming |
+| HTML & CSS | Web Development |
+| Linux | Operating Systems |
+| Bash | Shell Scripting |
+| Git & GitHub | Version Control |
+| REST API | API Integration |
 
-|------------|-----------------------------------------------------|
+## My Projects
 
-| Languages | Python (Beginner), Bash / Shell Scripting |
-
-| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
-
-| Concepts | File Systems, Process Management, REST APIs, Markdown |
-
-## Featured Projects
-
-- [CSE103 Lab — LAB 3](https://github.com/[username]/cse103-lab-LAB3)
-
-Git workflows, API interaction, and Markdown documentation
-
-## Currently Working On
-
-- Semester 1 lab projects and building daily problem-solving habits
+- [DeveloperPortfolio](https://github.com/shivam12314/DeveloperPortfolio)
+- Digital Logic Gate Simulator
 
 ## Connect With Me
-
-- LinkedIn : https://www.linkedin.com/in/shivam-undefined-a318a1438/
-
-- Email : 2601730358@krmu.edu.in
+- GitHub: https://github.com/shivam12314
+- LinkedIn: ADD_YOUR_LINKEDIN_URL
